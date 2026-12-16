@@ -1,5 +1,10 @@
 # Lumen · Vault Agentic IAM
 
+> **First approach.** This repository is a first end-to-end look at agentic IAM with Vault: one demo that
+> connects the pieces. For the deep dive into the configuration, see
+> [Vault_Agent_Registry](https://github.com/jm-merchan/Vault_Agent_Registry) and its
+> [article on merchan.info](https://merchan.info/writing/vault-agent-registry/).
+
 Lumen is an authorization demo for AI agents. It uses an energy assistant as an
 example: users browse plans, save applications containing protected data, and
 request approval for a fictional contract.
